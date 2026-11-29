@@ -1,5 +1,15 @@
 # Último run
 
+## 20261129 19:00
+
+| Supermercado | Productos |
+|---|---|
+| Carrefour Argentina | 50 |
+| Coto Digital | 240 |
+| La Anónima | 161 |
+
+**Total: 451 productos** -- `resultados/todos_20261129.json`
+
 ## 20261128 18:40
 
 | Supermercado | Productos |
