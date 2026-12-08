@@ -1,5 +1,13 @@
 # Último run
 
+## 20261208 00:17
+
+| Supermercado | Productos |
+|---|---|
+| Carrefour Argentina | 50 |
+
+**Total: 50 productos** -- `resultados/todos_20261208.json`
+
 ## 20261206 19:01
 
 | Supermercado | Productos |
