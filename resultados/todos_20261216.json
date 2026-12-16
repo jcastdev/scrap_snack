@@ -7,7 +7,7 @@
     "precio": 2400,
     "precio_lista": 2400,
     "url": "https://www.carrefour.com.ar/snack-de-arroz-molinos-ala-sabor-cebolla-y-crema-80-grs-770851/p",
-    "timestamp": "2026-12-16T04:55:33.858665"
+    "timestamp": "2026-12-16T20:07:58.340475"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -17,7 +17,7 @@
     "precio": 3649,
     "precio_lista": 3649,
     "url": "https://www.carrefour.com.ar/snack-sabor-a-pizza-pep-rueditas-120-g-676529/p",
-    "timestamp": "2026-12-16T04:55:33.858685"
+    "timestamp": "2026-12-16T20:07:58.340496"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -27,7 +27,7 @@
     "precio": 5400,
     "precio_lista": 5400,
     "url": "https://www.carrefour.com.ar/snack-para-perros-pedigree-dentastix-7-u-razas-medianas/p",
-    "timestamp": "2026-12-16T04:55:33.858688"
+    "timestamp": "2026-12-16T20:07:58.340499"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -37,7 +37,7 @@
     "precio": 2400,
     "precio_lista": 2400,
     "url": "https://www.carrefour.com.ar/snack-de-arroz-molinos-ala-sabor-queso-80-grs-770850/p",
-    "timestamp": "2026-12-16T04:55:33.858690"
+    "timestamp": "2026-12-16T20:07:58.340504"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -47,7 +47,17 @@
     "precio": 1900,
     "precio_lista": 1900,
     "url": "https://www.carrefour.com.ar/snacks-de-arroz-dos-hermanos-jamon-80-g/p",
-    "timestamp": "2026-12-16T04:55:33.858692"
+    "timestamp": "2026-12-16T20:07:58.340507"
+  },
+  {
+    "supermercado": "Carrefour Argentina",
+    "categoria": "snacks",
+    "nombre": "Tapa para pascualina mediana Carrefour Classic criolla 230 g.",
+    "marca": "Gallo Snacks",
+    "precio": 1228.5,
+    "precio_lista": 1350,
+    "url": "https://www.carrefour.com.ar/tapa-para-pascualina-mediana-carrefour-classic-criolla-230-g-738886/p",
+    "timestamp": "2026-12-16T20:07:58.340509"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -57,7 +67,7 @@
     "precio": 2200,
     "precio_lista": 2200,
     "url": "https://www.carrefour.com.ar/snack-para-perros-pedigree-biscrok-100-g/p",
-    "timestamp": "2026-12-16T04:55:33.858694"
+    "timestamp": "2026-12-16T20:07:58.340511"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -67,7 +77,7 @@
     "precio": 2600,
     "precio_lista": 2600,
     "url": "https://www.carrefour.com.ar/pochoclos-gallo-snacks-con-caramelo-50-g-720571/p",
-    "timestamp": "2026-12-16T04:55:33.858695"
+    "timestamp": "2026-12-16T20:07:58.340512"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -77,7 +87,7 @@
     "precio": 2800,
     "precio_lista": 2800,
     "url": "https://www.carrefour.com.ar/snack-para-perros-pedigree-rodeo-4-u-carne/p",
-    "timestamp": "2026-12-16T04:55:33.858697"
+    "timestamp": "2026-12-16T20:07:58.340514"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -85,9 +95,9 @@
     "nombre": "Snack Doritos Dinamita Flamin' Hot 82 grs",
     "marca": "Doritos",
     "precio": 2599.2,
-    "precio_lista": 3249,
+    "precio_lista": 2599.2,
     "url": "https://www.carrefour.com.ar/snack-doritos-dinamita-flamin-hot-82-grs-757966/p",
-    "timestamp": "2026-12-16T04:55:33.858698"
+    "timestamp": "2026-12-16T20:07:58.340516"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -97,7 +107,7 @@
     "precio": 12599,
     "precio_lista": 12599,
     "url": "https://www.carrefour.com.ar/mix-desayuno-500-g/p",
-    "timestamp": "2026-12-16T04:55:33.858700"
+    "timestamp": "2026-12-16T20:07:58.340517"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -107,17 +117,7 @@
     "precio": 2250,
     "precio_lista": 2250,
     "url": "https://www.carrefour.com.ar/bizcochos-de-arroz-dulce-gallo-snacks-tortita-negra-50-g-718338/p",
-    "timestamp": "2026-12-16T04:55:33.858702"
-  },
-  {
-    "supermercado": "Carrefour Argentina",
-    "categoria": "snacks",
-    "nombre": "Snacks Buckin Takis Blue Heat 49 grs",
-    "marca": "Takis",
-    "precio": 2300,
-    "precio_lista": 2300,
-    "url": "https://www.carrefour.com.ar/snacks-buckin-takis-blue-heat-49-grs-787144/p",
-    "timestamp": "2026-12-16T04:55:33.858704"
+    "timestamp": "2026-12-16T20:07:58.340527"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -127,7 +127,17 @@
     "precio": 1949,
     "precio_lista": 1949,
     "url": "https://www.carrefour.com.ar/snack-cebolla-caramelizada-dos-hermanos-80-grs776799/p",
-    "timestamp": "2026-12-16T04:55:33.858705"
+    "timestamp": "2026-12-16T20:07:58.340530"
+  },
+  {
+    "supermercado": "Carrefour Argentina",
+    "categoria": "snacks",
+    "nombre": "Snacks Buckin Takis Blue Heat 49 grs",
+    "marca": "Takis",
+    "precio": 2300,
+    "precio_lista": 2300,
+    "url": "https://www.carrefour.com.ar/snacks-buckin-takis-blue-heat-49-grs-787144/p",
+    "timestamp": "2026-12-16T20:07:58.340531"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -137,7 +147,7 @@
     "precio": 4300,
     "precio_lista": 4300,
     "url": "https://www.carrefour.com.ar/galletitas-de-arroz-gallo-snacks-de-queso-100-g-724634/p",
-    "timestamp": "2026-12-16T04:55:33.858707"
+    "timestamp": "2026-12-16T20:07:58.340533"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -147,7 +157,7 @@
     "precio": 2200,
     "precio_lista": 2200,
     "url": "https://www.carrefour.com.ar/chips-de-arroz-sabor-queso-gallo-snacks-60-grs-783196/p",
-    "timestamp": "2026-12-16T04:55:33.858708"
+    "timestamp": "2026-12-16T20:07:58.340535"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -157,7 +167,7 @@
     "precio": 4700,
     "precio_lista": 4700,
     "url": "https://www.carrefour.com.ar/snack-para-perros-pedigree-dentastix-7-u-razas-pequenas/p",
-    "timestamp": "2026-12-16T04:55:33.858710"
+    "timestamp": "2026-12-16T20:07:58.340537"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -167,7 +177,7 @@
     "precio": 2350,
     "precio_lista": 2350,
     "url": "https://www.carrefour.com.ar/snack-sabor-a-pizza-pep-rueditas-74-g-676530/p",
-    "timestamp": "2026-12-16T04:55:33.858711"
+    "timestamp": "2026-12-16T20:07:58.340539"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -177,7 +187,7 @@
     "precio": 8300,
     "precio_lista": 8300,
     "url": "https://www.carrefour.com.ar/snack-para-perros-pedigree-biscrok-500-g/p",
-    "timestamp": "2026-12-16T04:55:33.858713"
+    "timestamp": "2026-12-16T20:07:58.340542"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -187,7 +197,7 @@
     "precio": 4100,
     "precio_lista": 4100,
     "url": "https://www.carrefour.com.ar/galletitas-de-arroz-gallo-snacks-de-pizza-100-g-724637/p",
-    "timestamp": "2026-12-16T04:55:33.858715"
+    "timestamp": "2026-12-16T20:07:58.340544"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -197,7 +207,7 @@
     "precio": 3499,
     "precio_lista": 3499,
     "url": "https://www.carrefour.com.ar/galletas-de-arroz-gallo-snacks-crackeadas-100-g-718342/p",
-    "timestamp": "2026-12-16T04:55:33.858716"
+    "timestamp": "2026-12-16T20:07:58.340546"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -207,7 +217,7 @@
     "precio": 2100,
     "precio_lista": 2100,
     "url": "https://www.carrefour.com.ar/chips-de-arroz-sabor-pizza-gallo-snacks-60-grs-783195/p",
-    "timestamp": "2026-12-16T04:55:33.858718"
+    "timestamp": "2026-12-16T20:07:58.340547"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -217,7 +227,7 @@
     "precio": 3000,
     "precio_lista": 3000,
     "url": "https://www.carrefour.com.ar/snack-perros-golocan-bocaditos-carne-choco-100grs/p",
-    "timestamp": "2026-12-16T04:55:33.858720"
+    "timestamp": "2026-12-16T20:07:58.340549"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -227,7 +237,7 @@
     "precio": 2100,
     "precio_lista": 2100,
     "url": "https://www.carrefour.com.ar/snack-para-gato-whiskas-salmon-40-grs-736363/p",
-    "timestamp": "2026-12-16T04:55:33.858721"
+    "timestamp": "2026-12-16T20:07:58.340552"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -237,7 +247,7 @@
     "precio": 3100,
     "precio_lista": 3100,
     "url": "https://www.carrefour.com.ar/pochoclos-gallo-snacks-con-sal-marina-60-g-720572/p",
-    "timestamp": "2026-12-16T04:55:33.858726"
+    "timestamp": "2026-12-16T20:07:58.340554"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -247,7 +257,7 @@
     "precio": 4800,
     "precio_lista": 4800,
     "url": "https://www.carrefour.com.ar/bizcochos-de-arroz-salados-gallo-snacks-150-grs-783194/p",
-    "timestamp": "2026-12-16T04:55:33.858728"
+    "timestamp": "2026-12-16T20:07:58.340556"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -257,7 +267,7 @@
     "precio": 1900,
     "precio_lista": 1900,
     "url": "https://www.carrefour.com.ar/snacks-de-arroz-dos-hermanos-asado-80-g/p",
-    "timestamp": "2026-12-16T04:55:33.858729"
+    "timestamp": "2026-12-16T20:07:58.340558"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -267,7 +277,7 @@
     "precio": 3500,
     "precio_lista": 3500,
     "url": "https://www.carrefour.com.ar/snack-para-gato-whiskas-salmon-80-grs-736369/p",
-    "timestamp": "2026-12-16T04:55:33.858731"
+    "timestamp": "2026-12-16T20:07:58.340559"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -277,7 +287,7 @@
     "precio": 2800,
     "precio_lista": 2800,
     "url": "https://www.carrefour.com.ar/snack-para-perros-pedigree-dentastix-3-u-razas-medianas/p",
-    "timestamp": "2026-12-16T04:55:33.858732"
+    "timestamp": "2026-12-16T20:07:58.340561"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -287,7 +297,7 @@
     "precio": 12599,
     "precio_lista": 12599,
     "url": "https://www.carrefour.com.ar/mix-equilibrio-500-g/p",
-    "timestamp": "2026-12-16T04:55:33.858734"
+    "timestamp": "2026-12-16T20:07:58.340563"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -297,7 +307,7 @@
     "precio": 2800,
     "precio_lista": 2800,
     "url": "https://www.carrefour.com.ar/snack-para-perros-pedigree-rodeo-4-u-pollo/p",
-    "timestamp": "2026-12-16T04:55:33.858736"
+    "timestamp": "2026-12-16T20:07:58.340564"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -307,7 +317,7 @@
     "precio": 2100,
     "precio_lista": 2100,
     "url": "https://www.carrefour.com.ar/bizcochos-de-arroz-dulce-gallo-snacks-bolsa-60-grs-783191/p",
-    "timestamp": "2026-12-16T04:55:33.858737"
+    "timestamp": "2026-12-16T20:07:58.340566"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -317,7 +327,7 @@
     "precio": 3500,
     "precio_lista": 3500,
     "url": "https://www.carrefour.com.ar/snack-para-gato-whiskas-pollo-80-grs-736365/p",
-    "timestamp": "2026-12-16T04:55:33.858739"
+    "timestamp": "2026-12-16T20:07:58.340570"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -325,9 +335,9 @@
     "nombre": "Snack Doritos Dinamita Flamin' Hot 45 grs",
     "marca": "Doritos",
     "precio": 1827.5,
-    "precio_lista": 2150,
+    "precio_lista": 1827.5,
     "url": "https://www.carrefour.com.ar/snack-doritos-dinamita-flamin-hot-45-grs-757965/p",
-    "timestamp": "2026-12-16T04:55:33.858742"
+    "timestamp": "2026-12-16T20:07:58.340571"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -337,7 +347,7 @@
     "precio": 5600,
     "precio_lista": 5600,
     "url": "https://www.carrefour.com.ar/galletitas-de-arroz-gallo-snacks-de-queso-150-g-724635/p",
-    "timestamp": "2026-12-16T04:55:33.858744"
+    "timestamp": "2026-12-16T20:07:58.340573"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -347,7 +357,7 @@
     "precio": 2500,
     "precio_lista": 2500,
     "url": "https://www.carrefour.com.ar/snacks-horneados-granix-veggie-snacks-pizza-90-g-15241/p",
-    "timestamp": "2026-12-16T04:55:33.858745"
+    "timestamp": "2026-12-16T20:07:58.340575"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -357,7 +367,7 @@
     "precio": 13129,
     "precio_lista": 13129,
     "url": "https://www.carrefour.com.ar/mix-vital-500-g-652673/p",
-    "timestamp": "2026-12-16T04:55:33.858747"
+    "timestamp": "2026-12-16T20:07:58.340577"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -367,7 +377,7 @@
     "precio": 5400,
     "precio_lista": 5400,
     "url": "https://www.carrefour.com.ar/galletitas-de-arroz-gallo-snacks-de-pizza-150-g-724638/p",
-    "timestamp": "2026-12-16T04:55:33.858748"
+    "timestamp": "2026-12-16T20:07:58.340579"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -377,27 +387,7 @@
     "precio": 3500,
     "precio_lista": 3500,
     "url": "https://www.carrefour.com.ar/snack-para-gato-whiskas-carne-80-grs-736367/p",
-    "timestamp": "2026-12-16T04:55:33.858750"
-  },
-  {
-    "supermercado": "Carrefour Argentina",
-    "categoria": "snacks",
-    "nombre": "Snacks horneados Granix Veggie snacks barbacoa 90 g.",
-    "marca": "Granix",
-    "precio": 2500,
-    "precio_lista": 2500,
-    "url": "https://www.carrefour.com.ar/snacks-horneados-granix-veggie-snacks-barbacoa-90-g/p",
-    "timestamp": "2026-12-16T04:55:33.858751"
-  },
-  {
-    "supermercado": "Carrefour Argentina",
-    "categoria": "snacks",
-    "nombre": "Snack para perros dentastix Pedigree adulto x 7 uni",
-    "marca": "Pedigree",
-    "precio": 7900,
-    "precio_lista": 7900,
-    "url": "https://www.carrefour.com.ar/snack-para-perros-dentastix-pedigree-adulto-x-7-uni-721992/p",
-    "timestamp": "2026-12-16T04:55:33.858753"
+    "timestamp": "2026-12-16T20:07:58.340581"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -407,7 +397,27 @@
     "precio": 2100,
     "precio_lista": 2100,
     "url": "https://www.carrefour.com.ar/snack-para-gato-whiskas-pollo-40-grs-736359/p",
-    "timestamp": "2026-12-16T04:55:33.858754"
+    "timestamp": "2026-12-16T20:07:58.340582"
+  },
+  {
+    "supermercado": "Carrefour Argentina",
+    "categoria": "snacks",
+    "nombre": "Snacks horneados Granix Veggie snacks barbacoa 90 g.",
+    "marca": "Granix",
+    "precio": 2500,
+    "precio_lista": 2500,
+    "url": "https://www.carrefour.com.ar/snacks-horneados-granix-veggie-snacks-barbacoa-90-g/p",
+    "timestamp": "2026-12-16T20:07:58.340584"
+  },
+  {
+    "supermercado": "Carrefour Argentina",
+    "categoria": "snacks",
+    "nombre": "Snack para perros dentastix Pedigree adulto x 7 uni",
+    "marca": "Pedigree",
+    "precio": 7900,
+    "precio_lista": 7900,
+    "url": "https://www.carrefour.com.ar/snack-para-perros-dentastix-pedigree-adulto-x-7-uni-721992/p",
+    "timestamp": "2026-12-16T20:07:58.340586"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -417,7 +427,7 @@
     "precio": 2200,
     "precio_lista": 2200,
     "url": "https://www.carrefour.com.ar/snacks-de-arroz-dos-hermanos-sabor-pizza-80-g-703575/p",
-    "timestamp": "2026-12-16T04:55:33.858756"
+    "timestamp": "2026-12-16T20:07:58.340589"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -427,7 +437,7 @@
     "precio": 2200,
     "precio_lista": 2200,
     "url": "https://www.carrefour.com.ar/bizcochitos-de-arroz-salados-gallo-snacks-bolsa-60-grs-783192/p",
-    "timestamp": "2026-12-16T04:55:33.858759"
+    "timestamp": "2026-12-16T20:07:58.340592"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -437,7 +447,7 @@
     "precio": 900,
     "precio_lista": 900,
     "url": "https://www.carrefour.com.ar/snack-para-perros-pedigree-dentastix-1-u-razas-pequenas/p",
-    "timestamp": "2026-12-16T04:55:33.858760"
+    "timestamp": "2026-12-16T20:07:58.340594"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -447,7 +457,7 @@
     "precio": 3400,
     "precio_lista": 3400,
     "url": "https://www.carrefour.com.ar/snacks-buckin-takis-blue-heat-85-grs-787145/p",
-    "timestamp": "2026-12-16T04:55:33.858762"
+    "timestamp": "2026-12-16T20:07:58.340595"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -457,7 +467,7 @@
     "precio": 4200,
     "precio_lista": 4200,
     "url": "https://www.carrefour.com.ar/snack-para-perros-carrefour-hueso-medium/p",
-    "timestamp": "2026-12-16T04:55:33.858765"
+    "timestamp": "2026-12-16T20:07:58.340597"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -467,7 +477,7 @@
     "precio": 3000,
     "precio_lista": 3000,
     "url": "https://www.carrefour.com.ar/snack-perros-golocan-bocaditos-jamon-queso-100grs/p",
-    "timestamp": "2026-12-16T04:55:33.858767"
+    "timestamp": "2026-12-16T20:07:58.340599"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -477,7 +487,7 @@
     "precio": 3100,
     "precio_lista": 3100,
     "url": "https://www.carrefour.com.ar/snack-para-perro-pedigree-tasty-bites-de-carne-80-grs-778088/p",
-    "timestamp": "2026-12-16T04:55:33.858768"
+    "timestamp": "2026-12-16T20:07:58.340601"
   },
   {
     "supermercado": "Carrefour Argentina",
@@ -487,16 +497,6 @@
     "precio": 3480,
     "precio_lista": 3480,
     "url": "https://www.carrefour.com.ar/snack-tostis-shiva-de-jalapeno-y-limon-100-grs-767075/p",
-    "timestamp": "2026-12-16T04:55:33.858770"
-  },
-  {
-    "supermercado": "Carrefour Argentina",
-    "categoria": "snacks",
-    "nombre": "Snacks horneados Granix Veggie snacks cebolla 90 g.",
-    "marca": "Granix",
-    "precio": 2500,
-    "precio_lista": 2500,
-    "url": "https://www.carrefour.com.ar/snacks-horneados-granix-veggie-snacks-cebolla-90-g-15025/p",
-    "timestamp": "2026-12-16T04:55:33.858771"
+    "timestamp": "2026-12-16T20:07:58.340602"
   }
 ]
