@@ -1,5 +1,14 @@
 # Último run
 
+## 20261220 15:57
+
+| Supermercado | Productos |
+|---|---|
+| Carrefour Argentina | 50 |
+| La Anónima | 154 |
+
+**Total: 204 productos** -- `resultados/todos_20261220.json`
+
 ## 20261219 15:40
 
 | Supermercado | Productos |
